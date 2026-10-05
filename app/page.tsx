@@ -179,7 +179,7 @@ export default function Home() {
                 href="https://www.heidydelacruz.com/my-podcast-won-an-award"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-1/3 max-w-xs mx-auto sm:mx-0 text-center block"
+                className="w-full sm:w-1/4 max-w-xs mx-auto sm:mx-0 text-center block"
               >
                 <div className="relative aspect-square">
                   <Image
@@ -201,7 +201,7 @@ export default function Home() {
                 href="https://theamericandreampodcast.substack.com/p/the-american-dream-in-the-eyes-of"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-1/3 max-w-xs mx-auto sm:mx-0 text-center block"
+                className="w-full sm:w-1/4 max-w-xs mx-auto sm:mx-0 text-center block"
               >
                 <div className="relative aspect-square">
                   <Image
@@ -221,7 +221,7 @@ export default function Home() {
                 href="https://www.entreprenista.com/contributors/heidy-de-la-cruz"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-1/3 max-w-xs mx-auto sm:mx-0 text-center block"
+                className="w-full sm:w-1/4 max-w-xs mx-auto sm:mx-0 text-center block"
               >
                 <div className="relative aspect-square">
                   <Image
@@ -236,6 +236,26 @@ export default function Home() {
                   Entreprenista
                 </p>
                 <p className="text-sm text-gray-600">Featured Contributor</p>
+              </a>
+              <a
+                href="https://www.instagram.com/reel/DdZ_cnLTV1K/?stkn=YzU2dzhkaG5uOTJi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-1/4 max-w-xs mx-auto sm:mx-0 text-center block"
+              >
+                <div className="relative aspect-square">
+                  <Image
+                    src="/images/Telemundo.png"
+                    alt="Heidy De La Cruz — Telemundo Interview"
+                    fill
+                    className="object-contain"
+                    sizes="(max-width: 640px) 100vw, 320px"
+                  />
+                </div>
+                <p className="mt-3 text-sm font-semibold text-gray-900">
+                  Telemundo
+                </p>
+                <p className="text-sm text-gray-600">Interview Mentions</p>
               </a>
             </div>
           </div>
