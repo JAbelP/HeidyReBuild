@@ -255,7 +255,7 @@ export default function Home() {
                 <p className="mt-3 text-sm font-semibold text-gray-900">
                   Telemundo
                 </p>
-                <p className="text-sm text-gray-600">Interview Mentions</p>
+                <p className="text-sm text-gray-600">Interview</p>
               </a>
             </div>
           </div>
