@@ -57,6 +57,7 @@ export default async function BlogPostPage({ params }: Props) {
           src={image}
           alt={post.title.rendered}
           fill
+          unoptimized
           className="object-cover"
           priority
         />

@@ -16,6 +16,7 @@ export default function PostCard({ post }: { post: WPPost }) {
             src={image}
             alt={post.title.rendered}
             fill
+            unoptimized
             className="object-cover hover:scale-105 transition-transform duration-300"
           />
         </div>
