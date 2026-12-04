@@ -33,7 +33,7 @@ const services: Service[] = [
     buttonText: "Book Now",
     buttonHref: "https://stan.store/heidydelacruz/p/11-coaching-to-launch-your-podcast",
     isEmail: false,
-    image: "/images/services-hero.jpg",
+    image: "/images/services-hero.webp",
     imagePosition: "object-top",
   },
   {
@@ -55,7 +55,7 @@ const services: Service[] = [
     buttonText: "Enroll Now",
     buttonHref: "https://stan.store/heidydelacruz/p/launch-your-podcast-with-this-amazing-course",
     isEmail: false,
-    image: "/images/about-photo.jpg",
+    image: "/images/about-photo.webp",
     imagePosition: "object-top",
   },
   {
@@ -66,7 +66,7 @@ const services: Service[] = [
     buttonText: "Email Heidy",
     buttonHref: "mailto:heidy@heidydelacruz.com",
     isEmail: true,
-    image: "/images/services-photo.png",
+    image: "/images/services-photo.webp",
     imagePosition: "object-top",
   },
 ];
@@ -113,7 +113,7 @@ export default function ServicesPage() {
           {/* Hero image */}
           <div className="relative aspect-[3/4] w-full max-w-2xl mx-auto rounded-lg overflow-hidden">
             <Image
-              src="/images/HDLC4829.jpg"
+              src="/images/HDLC4829.webp"
               alt="Heidy De La Cruz – Podcast Coach"
               fill
               className="object-cover object-top"

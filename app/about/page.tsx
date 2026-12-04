@@ -182,7 +182,7 @@ export default function AboutPage() {
                   {/* Heidy photo */}
                   <div className="relative w-full" style={{ aspectRatio: "3/4" }}>
                     <Image
-                      src="/images/HDLC4829.jpg"
+                      src="/images/HDLC4829.webp"
                       alt="Heidy De La Cruz"
                       fill
                       className="object-cover"
@@ -200,7 +200,7 @@ export default function AboutPage() {
                     {/* Podcast cover */}
                     <div className="relative w-full rounded-xl overflow-hidden shadow-lg" style={{ aspectRatio: "1/1" }}>
                       <Image
-                        src="/images/The American Dream in  The Eyes of Immigrants .png"
+                        src="/images/The American Dream in  The Eyes of Immigrants .webp"
                         alt="The American Dream in the Eyes of Immigrants podcast"
                         fill
                         className="object-cover"
@@ -211,7 +211,7 @@ export default function AboutPage() {
                     {/* Award badge */}
                     <div className="relative w-full rounded-xl overflow-hidden bg-black" style={{ aspectRatio: "3/4" }}>
                       <Image
-                        src="/images/Winner Digital Asset_WWP Awards 2025.png"
+                        src="/images/Winner Digital Asset_WWP Awards 2025.webp"
                         alt="WWP Awards 2025 Winner"
                         fill
                         className="object-cover"

@@ -94,7 +94,7 @@ export default function Home() {
                 <div className="absolute -left-8 -top-8 w-full h-full bg-brand-red opacity-20 rounded-lg -z-10"></div>
                 <div className="relative aspect-[3/4] w-full max-w-md mx-auto">
                   <Image
-                    src="/images/RE9A0715_(2048).jpg"
+                    src="/images/RE9A0715_(2048).webp"
                     alt="Heidy De La Cruz - About Photo"
                     fill
                     className="object-cover rounded-lg"
@@ -183,7 +183,7 @@ export default function Home() {
               >
                 <div className="relative aspect-square">
                   <Image
-                    src="/images/The American Dream in  The Eyes of Immigrants .png"
+                    src="/images/The American Dream in  The Eyes of Immigrants .webp"
                     alt="2024 Women in Podcasting Awards — Best Society & Culture Podcast"
                     fill
                     className="object-contain"
@@ -205,7 +205,7 @@ export default function Home() {
               >
                 <div className="relative aspect-square">
                   <Image
-                    src="/images/Winner Digital Asset_WWP Awards 2025.png"
+                    src="/images/Winner Digital Asset_WWP Awards 2025.webp"
                     alt="2025 Women Who Podcast Award Winner"
                     fill
                     className="object-contain"
@@ -225,7 +225,7 @@ export default function Home() {
               >
                 <div className="relative aspect-square">
                   <Image
-                    src="/images/unnamed.png"
+                    src="/images/unnamed.webp"
                     alt="Heidy De La Cruz — Entreprenista Contributor"
                     fill
                     className="object-contain"
@@ -245,7 +245,7 @@ export default function Home() {
               >
                 <div className="relative aspect-square">
                   <Image
-                    src="/images/Telemundo.png"
+                    src="/images/Telemundo.webp"
                     alt="Heidy De La Cruz — Telemundo Interview"
                     fill
                     className="object-contain"
@@ -404,7 +404,7 @@ export default function Home() {
                   </div>
                   <div className="relative aspect-square mt-12">
                     <Image
-                      src="/images/collage-2.png"
+                      src="/images/collage-2.webp"
                       alt="Heidy De La Cruz - Collage Photo 2"
                       fill
                       className="object-cover rounded-lg"
@@ -413,7 +413,7 @@ export default function Home() {
                   </div>
                   <div className="relative aspect-square -mt-12">
                     <Image
-                      src="/images/collage-3.png"
+                      src="/images/collage-3.webp"
                       alt="Heidy De La Cruz - Collage Photo 3"
                       fill
                       className="object-cover rounded-lg"
@@ -544,7 +544,7 @@ export default function Home() {
                 <div className="absolute -right-8 top-1/2 -translate-y-1/2 w-64 h-64 bg-brand-red opacity-20 -z-10"></div>
                 <div className="relative aspect-[3/4] w-full max-w-md mx-auto">
                   <Image
-                    src="/images/services-photo.png"
+                    src="/images/services-photo.webp"
                     alt="Heidy De La Cruz - Services Photo"
                     fill
                     className="object-cover rounded-lg"
